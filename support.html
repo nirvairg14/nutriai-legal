@@ -3,50 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NutriAI — Support</title>
-<meta name="description" content="Help and contact for the NutriAI iOS app.">
+<title>BiteTab — Support</title>
+<meta name="description" content="Help with BiteTab, the nutrition app for iPhone: contact, backups, new phones, deleting data and subscriptions.">
 <style>
-  :root { --paper:#f3f7fd; --ink:#1f2937; --muted:#5b6676; --card:#fff; --line:#e3eaf3; --leaf:#22a35a; }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-    --paper:#0f1419; --ink:#e8eef5; --muted:#9aa7b5; --card:#161c23; --line:#263039; --leaf:#35c06f; } }
-  :root[data-theme="dark"] { --paper:#0f1419; --ink:#e8eef5; --muted:#9aa7b5; --card:#161c23; --line:#263039; --leaf:#35c06f; }
+  :root {
+    --paper: #f3f7fd; --ink: #1f2937; --muted: #5b6676;
+    --card: #ffffff; --line: #e3eaf3; --leaf: #1b7d43;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0f1419; --ink: #e8eef5; --muted: #9aa7b5;
+      --card: #161c23; --line: #263039; --leaf: #4fd085;
+    }
+  }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--paper); color:var(--ink); padding:0 16px;
-    font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:48px 0 96px; }
-  h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; letter-spacing:-0.02em; }
-  h2 { font-size:1.2rem; margin:36px 0 10px; letter-spacing:-0.01em; }
-  p { margin:0 0 16px; } a { color:var(--leaf); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; margin:0 0 28px; }
-  .card p:last-child { margin-bottom:0; }
-  footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--line); color:var(--muted); font-size:.95rem; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 0 16px;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 0 96px; }
+  nav { font-size: 0.95rem; margin: 0 0 32px; }
+  nav a { margin-right: 18px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .updated { color: var(--muted); font-size: 0.95rem; margin: 0 0 32px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  h3 { font-size: 1.05rem; margin: 28px 0 8px; }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--leaf); }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 20px 22px; margin: 0 0 32px;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+  strong { font-weight: 650; }
+  blockquote { margin: 0 0 16px; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  footer {
+    margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 0.95rem;
+  }
 </style>
 </head>
 <body>
 <main>
-  <h1>NutriAI — Support</h1>
+  <nav><a href="./">Privacy</a><a href="support.html">Support</a><a href="data/">Food data</a></nav>
+  <h1>BiteTab — Support</h1>
+  <p class="updated">Last updated: 10 December 2026</p>
+
   <div class="card">
-    <p>Questions, bug reports or feedback: <strong>CONTACT_EMAIL_PLACEHOLDER</strong></p>
-    <p>NutriAI stores everything on your device, so please include what you were doing when something went wrong &mdash; there are no server logs for us to look at.</p>
+    <p><strong>Need help?</strong> Email <a href="mailto:bitetabcontact@gmail.com">bitetabcontact@gmail.com</a>. We usually reply within a few days.</p>
+    <p>Please don&rsquo;t send anything from your diary unless you want to; we never need it.</p>
   </div>
 
-  <h2>Where is my data?</h2>
-  <p>On your phone, encrypted, and nowhere else. There is no account and no server. If you delete the app without exporting a backup, the data is gone and cannot be recovered &mdash; not by you, and not by us.</p>
+  <h2>Common questions</h2>
 
-  <h2>How do I back up or move to a new phone?</h2>
-  <p>Open Privacy &amp; data, then Back up now. You choose a passphrase and the encrypted file goes wherever you send it. Restore it on the new device with the same passphrase. Keep that passphrase safe: nobody can open the file without it.</p>
+  <h3>Do I need an account?</h3>
+  <p>No. Open the app, set your goal, and start logging. There&rsquo;s no sign-up and no password.</p>
 
-  <h2>A nutrition number looks wrong</h2>
-  <p>Every restaurant figure is the chain&rsquo;s own published information for your country, with the source and retrieval date shown in the app. Open that source and compare. If the chain has changed a figure, a later app update brings the new data with a new retrieval date.</p>
+  <h3>Where is my data?</h3>
+  <p>On your iPhone, encrypted, and in your iPhone&rsquo;s own backups if you use iCloud Backup or an encrypted computer backup. We never see it. See the <a href="./">privacy policy</a>.</p>
 
-  <h2>Why does the app need the camera or microphone?</h2>
-  <p>The camera scans barcodes, photos read a nutrition label you choose, and the microphone is for voice logging. All optional, and none of it is sent to us.</p>
+  <h3>I&rsquo;m getting a new iPhone. Will my diary come with me?</h3>
+  <p>Yes, if you move with iCloud Backup, Quick Start, or an <em>encrypted</em> computer backup. An unencrypted computer backup can&rsquo;t carry the encryption key. If that happens, BiteTab shows a screen saying your data couldn&rsquo;t be opened, and it never deletes it. You can also make a BiteTab backup file any time (More &rarr; Account &rarr; Back up now, then &ldquo;Create encrypted backup&rdquo;) and restore it on the new phone.</p>
 
-  <h2>Does it work offline?</h2>
-  <p>Yes. The only network request is looking up a barcode or a food search you typed, and you can turn that off entirely.</p>
+  <h3>How do I delete everything?</h3>
+  <p>More &rarr; Account &rarr; Delete all my data. It erases everything BiteTab stored on your iPhone and stops Apple Health syncing. If you connected Apple Health, what BiteTab saved there stays unless you switch on &ldquo;Also remove what BiteTab saved in Apple Health&rdquo; on the same screen. You can also remove it later in Health &rarr; Sharing &rarr; Apps &rarr; BiteTab.</p>
 
-  <p><a href="./">Privacy policy</a></p>
-  <footer>NutriAI &mdash; nutrition tracking that keeps your data on your phone.</footer>
+  <h3>How do I cancel or manage Premium?</h3>
+  <p>On your iPhone: Settings &rarr; your name &rarr; Subscriptions &rarr; BiteTab. Apple handles all payments, so we can&rsquo;t see or change your subscription. If you reinstall BiteTab or move to a new iPhone, open More &rarr; BiteTab Premium and tap &ldquo;Restore purchases&rdquo;. For a refund, use Apple&rsquo;s <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+  <h3>Does it work without internet?</h3>
+  <p>Yes. Your diary and the built-in Australian foods work offline. You only need internet to search products online or look up a barcode.</p>
+
+  <h3>I scanned a barcode and nothing came up.</h3>
+  <p>Open Food Facts doesn&rsquo;t have that product yet. You can add it as your own food in a few seconds, and it&rsquo;s saved for next time.</p>
+
+  <h3>A food&rsquo;s numbers look wrong.</h3>
+  <ul>
+    <li>Built-in Australian foods come from Food Standards Australia New Zealand and are averages; real foods vary. See <a href="data/">Food data</a>.</li>
+    <li>Products from Open Food Facts are entered by volunteers, so check them against the label. You can edit your saved copy, and you can fix the product on <a href="https://world.openfoodfacts.org">openfoodfacts.org</a> for everyone.</li>
+  </ul>
+
+  <h3>Is there an Android version?</h3>
+  <p>Not yet. BiteTab is iPhone only.</p>
+
+  <h3>Is BiteTab medical advice?</h3>
+  <p>No. It gives general nutrition information. For medical questions, talk to a doctor or an Accredited Practising Dietitian.</p>
+
+  <h2>Terms of use</h2>
+  <p>BiteTab is provided under Apple&rsquo;s standard <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>.</p>
+
+  <h2>Still stuck?</h2>
+  <p>Email <a href="mailto:bitetabcontact@gmail.com">bitetabcontact@gmail.com</a> with your iPhone model, your iOS version and what happened.</p>
+
+  <footer>BiteTab &middot; <a href="./">Privacy</a> &middot; <a href="data/">Food data</a></footer>
 </main>
 </body>
 </html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BiteTab — Food data</title>
+<meta name="description" content="Where BiteTab's built-in Australian foods come from, and the converted FSANZ data files, published under FSANZ's licences.">
+<style>
+  :root {
+    --paper: #f3f7fd; --ink: #1f2937; --muted: #5b6676;
+    --card: #ffffff; --line: #e3eaf3; --leaf: #1b7d43;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0f1419; --ink: #e8eef5; --muted: #9aa7b5;
+      --card: #161c23; --line: #263039; --leaf: #4fd085;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 0 16px;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 0 96px; }
+  nav { font-size: 0.95rem; margin: 0 0 32px; }
+  nav a { margin-right: 18px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .updated { color: var(--muted); font-size: 0.95rem; margin: 0 0 32px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  h3 { font-size: 1.05rem; margin: 28px 0 8px; }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--leaf); }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 20px 22px; margin: 0 0 32px;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+  strong { font-weight: 650; }
+  blockquote { margin: 0 0 16px; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+  footer {
+    margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 0.95rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="../">Privacy</a><a href="../support.html">Support</a><a href="./">Food data</a></nav>
+  <h1>BiteTab — Food data</h1>
+  <p class="updated">Last updated: 10 December 2026</p>
+
+  <div class="card">
+    <p>BiteTab&rsquo;s built-in Australian foods come from <strong>Food Standards Australia New Zealand (FSANZ)</strong>. The converted copies the app uses are published here, openly, under the same licences FSANZ gives them.</p>
+    <p>Nothing here implies that FSANZ endorses BiteTab.</p>
+  </div>
+
+  <h2>Australian basic foods</h2>
+  <p><a href="au/afcd.json">afcd.json</a>: a converted copy of the <strong>Australian Food Composition Database &ndash; Release 3</strong>, with typical sizes from the AUSNUT 2023 food measures.</p>
+  <p>Citation: Food Standards Australia New Zealand (2025). Australian Food Composition Database &ndash; Release 3. Canberra: FSANZ.</p>
+  <p>Licence: the <a href="https://www.foodstandards.gov.au/science-data/monitoringnutrients/afcd/datauserlicenceagreement">FSANZ Data User Licence Agreement</a>, based on Creative Commons Attribution-ShareAlike 3.0 Australia. This converted copy is shared under the same licence.</p>
+  <blockquote>There are limitations associated with food composition databases. Food composition data used in the database or databases may represent an average of the nutrient content of a particular sample of foods and ingredients, determined at a particular time. The nutrient composition of foods and ingredients can vary substantially between batches and brands because of a number of factors, including changes in season, processing practices and ingredient source, and methods of calculation.</blockquote>
+  <blockquote>This data is based on Australian data and Australian data may not be appropriate for use in other countries.</blockquote>
+
+  <h2>Australian dishes and packaged foods</h2>
+  <p><a href="au/ausnut.json">ausnut.json</a>: the <strong>AUSNUT 2023</strong> foods that are not in the database above.</p>
+  <p>&copy; Food Standards Australia New Zealand. Licence: <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 (CC BY 4.0)</a>.</p>
+
+  <h2>What changed from the originals</h2>
+  <p>The values are FSANZ&rsquo;s own. The files were trimmed to the nutrients the app shows, converted to JSON, and given kcal (kJ &divide; 4.184), the only value FSANZ did not publish. A few raw fruit and vegetables with no FSANZ whole-unit measure take their typical size from USDA FoodData Central (public domain). The full list of changes, sources, retrieval dates and file checksums is in <a href="au/NOTICE.md">NOTICE.md</a>.</p>
+
+  <footer>BiteTab &middot; <a href="../">Privacy</a> &middot; <a href="../support.html">Support</a></footer>
+</main>
+</body>
+</html>
