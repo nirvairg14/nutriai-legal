@@ -59,7 +59,7 @@
       <li>We have no servers, so your diary never comes to us.</li>
       <li>Your diary lives on your iPhone, encrypted, and in your iPhone&rsquo;s own backups if you use them.</li>
       <li>If you connect Apple Health, the numbers you log are also saved in Apple Health (and in iCloud if you sync Health), and nowhere else.</li>
-      <li>To look up food, the app sends Open Food Facts a barcode or the words you searched. Nothing about you goes with it.</li>
+      <li>To look up food, the app sends Open Food Facts a barcode or the words you searched. Nothing from your diary or profile goes with it.</li>
       <li>Email us at <a href="mailto:bitetabcontact@gmail.com">bitetabcontact@gmail.com</a> with any question.</li>
     </ul>
   </div>
@@ -82,7 +82,7 @@
   <p>You can export a BiteTab backup file. It&rsquo;s encrypted with a passphrase you choose, and it goes wherever you send it (Files, AirDrop, your own cloud storage). We never receive it. If you lose the passphrase, nobody, including us, can open the file.</p>
 
   <h2>The only things the app sends over the internet</h2>
-  <p>BiteTab talks to exactly one outside service, <strong>Open Food Facts</strong> (the free, open food database), and only to look up food:</p>
+  <p>Apart from Apple&rsquo;s own App Store (below), BiteTab talks to exactly one outside service, <strong>Open Food Facts</strong> (the free, open food database), and only to look up food:</p>
   <ul>
     <li><strong>Scanning a barcode</strong> sends the barcode digits.</li>
     <li><strong>Searching for a food</strong> sends the words you typed, plus a fixed request for products sold in Australia.</li>
@@ -91,7 +91,7 @@
   <p>Each request also carries a fixed app identifier, the version number and our contact address, never anything about you.</p>
   <p>Nothing else is ever sent: not your name, your diary, your goals, or an identifier for you or your device. Like any website you visit, Open Food Facts can see your internet (IP) address when it receives a request. Their privacy policy is at <a href="https://world.openfoodfacts.org/privacy">world.openfoodfacts.org/privacy</a>.</p>
   <p><strong>Built-in foods use no internet.</strong> The Australian foods (from Food Standards Australia New Zealand) are stored inside the app.</p>
-  <p><strong>Fully offline mode</strong> switches off online lookups. With it on, BiteTab makes no internet requests at all.</p>
+  <p><strong>Fully offline mode</strong> switches off online lookups, so BiteTab sends nothing to Open Food Facts. Your iPhone still asks Apple&rsquo;s App Store for subscription prices and purchases, which carries nothing from your diary.</p>
 
   <h2>Apple Health</h2>
   <p>Apple Health is optional and off until you switch it on.</p>
@@ -102,6 +102,7 @@
     <li><strong>From when:</strong> Apple Health gets what you log after you connect it. Earlier days stay in BiteTab.</li>
     <li><strong>Switching it off:</strong> this stops all reading and saving straight away. What BiteTab already saved stays in Apple Health until you remove it, either in BiteTab (Connect &rarr; Remove what BiteTab saved in Apple Health) or in Health &rarr; Sharing &rarr; Apps &rarr; BiteTab. Anything you typed in Health, or another app saved, is never removed by BiteTab.</li>
     <li><strong>Restoring a backup</strong> switches Apple Health off on that iPhone until you switch it on again.</li>
+    <li>Readings that arrive while BiteTab is closed wait in a file protected by iOS on your iPhone until BiteTab opens and adds them.</li>
     <li>You can change or remove these permissions at any time in the Health app.</li>
   </ul>
 
@@ -114,7 +115,7 @@
 
   <h2>Widgets, Siri and notifications</h2>
   <ul>
-    <li>BiteTab&rsquo;s widgets and Siri can show today&rsquo;s numbers on your iPhone. You can hide the numbers in Settings.</li>
+    <li>BiteTab&rsquo;s widgets and Siri can show today&rsquo;s numbers on your iPhone. To do that, today&rsquo;s numbers are kept in a shared area on your iPhone that iOS protects. You can hide the numbers in More &rarr; Display &rarr; Hide numbers on widgets and Siri.</li>
     <li>Reminders are scheduled on your iPhone. No notification servers are involved.</li>
   </ul>
 
@@ -129,7 +130,7 @@
   </ul>
 
   <h2>Purchases</h2>
-  <p>BiteTab Premium is sold through Apple. Apple handles the payment and the subscription, so we never receive your card or payment details. You can manage or cancel it at any time in your iPhone&rsquo;s Settings &rarr; your name &rarr; Subscriptions.</p>
+  <p>BiteTab Premium is sold through Apple. Apple handles the payment and the subscription, so we never receive your card or payment details. Your iPhone contacts Apple&rsquo;s App Store for prices and purchases. You can manage or cancel it at any time in your iPhone&rsquo;s Settings &rarr; your name &rarr; Subscriptions.</p>
 
   <h2>These pages and email</h2>
   <ul>
@@ -138,7 +139,7 @@
   </ul>
 
   <h2>Children</h2>
-  <p>BiteTab is not directed at children under 13. We don&rsquo;t knowingly collect information from anyone, children included.</p>
+  <p>BiteTab is made for people aged 14 and over; setup asks your age. We don&rsquo;t knowingly collect information from anyone, children included.</p>
 
   <h2>Health information is general information only</h2>
   <p>BiteTab provides nutrition information and general guidance. It does not diagnose, treat or prevent any condition, and it isn&rsquo;t a substitute for advice from a qualified health professional.</p>
